@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: nexxar-mcp-server
+  ai:
+    mcp:
+      server:
+        name: nexxar-reporting-tools
+        version: 1.0.0
+        transport: stdio
+        annotation-scanner:
+          enabled: true
+
+finnhub:
+  api:
+    key: ${FINNHUB_API_KEY}
